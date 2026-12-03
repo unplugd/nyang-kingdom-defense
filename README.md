@@ -2,6 +2,8 @@
 
 스마트폰 세로 한 손 조작에 맞춘 **킹덤 러시(Kingdom Rush) 스타일**의 HTML5 픽셀아트 타워 디펜스 게임입니다.
 
+👉 **지금 바로 플레이 (모바일/PC)**: https://unplugd.github.io/nyang-kingdom-defense/
+
 ## 주요 특징
 - **3개 테마 스테이지**
   1. **Stage 1 — 평화로운 초원 마을** (10 웨이브, S자 길목)
