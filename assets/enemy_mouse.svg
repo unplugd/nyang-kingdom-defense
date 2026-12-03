@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="mouseFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Curled pink tail -->
+  <path d="M37 98 Q14 100 15 82 Q16 70 25 73 Q29 76 26 84 Q27 91 39 91" fill="none" stroke="#3a2318" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M37 98 Q14 100 15 82 Q16 70 25 73 Q29 76 26 84 Q27 91 39 91" fill="none" stroke="#fda4af" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Big round ears -->
+  <circle cx="42" cy="40" r="16" fill="url(#mouseFur)" stroke="#3a2318" stroke-width="3.6"/>
+  <circle cx="42" cy="41" r="9.5" fill="#fda4af"/>
+  <circle cx="82" cy="40" r="16" fill="url(#mouseFur)" stroke="#3a2318" stroke-width="3.6"/>
+  <circle cx="82" cy="41" r="9.5" fill="#fda4af"/>
+
+  <!-- Chubby body & stubby feet -->
+  <path d="M38 77 Q35 104 42 112 Q51 115 54 110 L55 105 L67 105 L68 110 Q72 115 81 112 Q87 104 83 77 Z" fill="url(#mouseFur)" stroke="#3a2318" stroke-width="3.6" stroke-linejoin="round"/>
+  <ellipse cx="61" cy="94" rx="12" ry="11" fill="#f1f5f9"/>
+
+  <!-- Tiny fishbone held in paw -->
+  <g transform="translate(96, 86) rotate(-22)">
+    <line x1="-13" y1="0" x2="11" y2="0" stroke="#3a2318" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="-7" y1="-5" x2="-7" y2="5" stroke="#3a2318" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-1" y1="-6" x2="-1" y2="6" stroke="#3a2318" stroke-width="4" stroke-linecap="round"/>
+    <line x1="5" y1="-4.5" x2="5" y2="4.5" stroke="#3a2318" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="10,0 17,-5 17,5" fill="#f8fafc" stroke="#3a2318" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="-13" y1="0" x2="11" y2="0" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="-7" y1="-5" x2="-7" y2="5" stroke="#f8fafc" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="-1" y1="-6" x2="-1" y2="6" stroke="#f8fafc" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="5" y1="-4.5" x2="5" y2="4.5" stroke="#f8fafc" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <!-- Right paw -->
+  <path d="M77 82 Q88 84 91 91 Q86 96 79 91" fill="#fda4af" stroke="#3a2318" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Left paw -->
+  <path d="M40 82 Q31 89 35 95 Q41 96 45 90" fill="#fda4af" stroke="#3a2318" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Head -->
+  <ellipse cx="62" cy="60" rx="25" ry="20" fill="url(#mouseFur)" stroke="#3a2318" stroke-width="3.6"/>
+  <!-- Cheeky thief bandit mask -->
+  <path d="M40 56 Q52 49 63 55 Q74 49 85 56 Q84 65 73 65 Q67 64 63 60 Q58 64 52 65 Q41 65 40 56 Z" fill="#334155" stroke="#3a2318" stroke-width="2"/>
+  <!-- Shiny eyes -->
+  <circle cx="53" cy="58" r="4.3" fill="#1e1b18"/>
+  <circle cx="73" cy="58" r="4.3" fill="#1e1b18"/>
+  <circle cx="51.7" cy="56.5" r="1.6" fill="#fff"/>
+  <circle cx="71.7" cy="56.5" r="1.6" fill="#fff"/>
+  <!-- Pink nose & cheeky grin -->
+  <ellipse cx="64" cy="64" rx="3.4" ry="2.4" fill="#fb7185" stroke="#3a2318" stroke-width="1.6"/>
+  <path d="M56 70 Q63 74 71 69" fill="none" stroke="#3a2318" stroke-width="2.3" stroke-linecap="round"/>
+  <!-- Whiskers -->
+  <line x1="36" y1="63" x2="45" y2="64" stroke="#3a2318" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="36" y1="68" x2="45" y2="67" stroke="#3a2318" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="81" y1="64" x2="90" y2="63" stroke="#3a2318" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="81" y1="67" x2="90" y2="68" stroke="#3a2318" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

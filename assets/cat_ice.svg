@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="snowFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d8f0ff"/>
+    </linearGradient>
+    <linearGradient id="iceHat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="iceCape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fluffy snow tail -->
+  <path d="M37 97 Q12 96 13 76 Q15 62 27 67 Q33 70 29 82 Q30 88 41 90" fill="url(#snowFur)" stroke="#3a2318" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Frost-blue cape with white trim -->
+  <path d="M38 78 Q25 98 29 112 Q60 117 85 110 Q89 94 78 78 Z" fill="url(#iceCape)" stroke="#3a2318" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M30 109 Q45 115 60 113 Q74 115 84 109" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Body & stubby legs -->
+  <path d="M41 80 Q38 108 43 116 Q49 118 53 114 L54 106 L66 106 L67 114 Q71 118 77 116 Q82 108 79 80 Z" fill="url(#snowFur)" stroke="#3a2318" stroke-width="3.6" stroke-linejoin="round"/>
+
+  <!-- Left paw -->
+  <path d="M41 84 Q31 92 36 98 Q42 100 46 92" fill="url(#snowFur)" stroke="#3a2318" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Fluffy fur collar -->
+  <path d="M40 78 Q46 84 53 81 Q60 86 67 81 Q74 84 80 78 Q72 72 60 75 Q48 72 40 78 Z" fill="#ffffff" stroke="#3a2318" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="60" cy="82" r="4" fill="#93c5fd" stroke="#3a2318" stroke-width="2.2"/>
+
+  <!-- Ice crystal wand & right paw -->
+  <line x1="82" y1="98" x2="105" y2="54" stroke="#7c4a26" stroke-width="4.8" stroke-linecap="round"/>
+  <line x1="82" y1="98" x2="105" y2="54" stroke="#3a2318" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M76 85 Q87 86 90 93 Q87 98 80 94" fill="url(#snowFur)" stroke="#3a2318" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Snowflake crystal on wand -->
+  <g transform="translate(106, 46)">
+    <polygon points="0,-16 4,-5 15,-8 7,0 15,8 4,5 0,16 -4,5 -15,8 -7,0 -15,-8 -4,-5" fill="#bae6fd" stroke="#3a2318" stroke-width="2.8" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="4.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+    <circle cx="-13" cy="-12" r="1.8" fill="#7dd3fc" stroke="#3a2318" stroke-width="1.2"/>
+    <circle cx="13" cy="11" r="1.6" fill="#bae6fd" stroke="#3a2318" stroke-width="1.2"/>
+  </g>
+
+  <!-- Kitten head -->
+  <ellipse cx="60" cy="59" rx="24" ry="20" fill="url(#snowFur)" stroke="#3a2318" stroke-width="3.6"/>
+  <!-- Cute pale ice blush & forehead spots -->
+  <ellipse cx="52" cy="46" rx="3" ry="1.8" fill="#bae6fd"/>
+  <ellipse cx="70" cy="46" rx="3" ry="1.8" fill="#bae6fd"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="44" cy="64" rx="4.5" ry="2.8" fill="#ff8fa3" opacity="0.72"/>
+  <ellipse cx="77" cy="64" rx="4.5" ry="2.8" fill="#ff8fa3" opacity="0.72"/>
+  <!-- Sparkling eyes -->
+  <circle cx="51" cy="57" r="4.7" fill="#3a2318"/>
+  <circle cx="71" cy="57" r="4.7" fill="#3a2318"/>
+  <circle cx="49.4" cy="55.2" r="1.8" fill="#fff"/>
+  <circle cx="69.4" cy="55.2" r="1.8" fill="#fff"/>
+  <circle cx="52.6" cy="58.8" r="1" fill="#fff"/>
+  <circle cx="72.6" cy="58.8" r="1" fill="#fff"/>
+  <!-- Sweet nose & smile -->
+  <polygon points="59,63 63,63 61,65.5" fill="#ff758f" stroke="#3a2318" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M55 68 Q58 71 61 67 Q64 71 67 68" fill="none" stroke="#3a2318" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- White cat ears -->
+  <path d="M38 44 L36 28 L49 36 Z" fill="url(#snowFur)" stroke="#3a2318" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M40 41 L39 32 L46 37 Z" fill="#ffb3c1"/>
+  <path d="M82 44 L84 28 L71 36 Z" fill="url(#snowFur)" stroke="#3a2318" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M80 41 L81 32 L74 37 Z" fill="#ffb3c1"/>
+
+  <!-- Sky-blue pointed wizard hat -->
+  <path d="M40 39 Q46 18 33 15 Q52 8 69 20 Q78 28 80 39 Z" fill="url(#iceHat)" stroke="#3a2318" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M40 38 Q60 32 80 38 L81 43 Q60 37 39 43 Z" fill="#2563eb" stroke="#3a2318" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M26 48 Q60 34 94 46 Q64 43 26 48 Z" fill="#1d4ed8" stroke="#3a2318" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- Snowflake badge on hat -->
+  <polygon points="61,24 63,29 68,28 64,32 68,36 63,35 61,40 59,35 54,36 58,32 54,28 59,29" fill="#e0f2fe" stroke="#3a2318" stroke-width="2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,8 @@
+Kenney Tiny Town & Tiny Dungeon
+Author: Kenney (https://kenney.nl)
+License: CC0 1.0 Universal (Public Domain)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Files:
+- tiny_town.png (Kenney Tiny Town tileset, 192x176, 16x16 grid)
+- tiny_dungeon.png (Kenney Tiny Dungeon tilemap_packed, 192x176, 16x16 grid)

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="scorpShell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Stubby cartoon legs -->
+  <path d="M40 90 L31 99 M47 95 L41 105 M79 95 L85 105 M86 90 L95 99" stroke="#3a2318" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Curled segmented tail arcing overhead -->
+  <circle cx="38" cy="70" r="8" fill="url(#scorpShell)" stroke="#3a2318" stroke-width="3.2"/>
+  <circle cx="33" cy="56" r="7.5" fill="url(#scorpShell)" stroke="#3a2318" stroke-width="3.2"/>
+  <circle cx="38" cy="41" r="7" fill="url(#scorpShell)" stroke="#3a2318" stroke-width="3.2"/>
+  <circle cx="51" cy="30" r="7" fill="url(#scorpShell)" stroke="#3a2318" stroke-width="3.2"/>
+  <!-- Purple stinger bulb + sharp point -->
+  <path d="M58 26 C64 19 76 23 73 34 C69 32 64 33 58 31 Z" fill="#9333ea" stroke="#3a2318" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- Chubby round scorpion body -->
+  <ellipse cx="64" cy="76" rx="25" ry="21" fill="url(#scorpShell)" stroke="#3a2318" stroke-width="3.8"/>
+  <ellipse cx="66" cy="84" rx="14" ry="10" fill="#fed7aa"/>
+
+  <!-- Left & right rounded cartoon pincers -->
+  <path d="M42 74 Q26 70 23 58 Q28 53 33 59 Q33 52 39 54 Q43 62 46 69" fill="url(#scorpShell)" stroke="#3a2318" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M87 74 Q103 70 107 58 Q102 53 97 59 Q97 52 91 54 Q87 62 84 69" fill="url(#scorpShell)" stroke="#3a2318" stroke-width="3.4" stroke-linejoin="round"/>
+
+  <!-- Rosy cheeks -->
+  <ellipse cx="50" cy="77" rx="4.2" ry="2.6" fill="#ff6b8b" opacity="0.72"/>
+  <ellipse cx="83" cy="77" rx="4.2" ry="2.6" fill="#ff6b8b" opacity="0.72"/>
+
+  <!-- Determined eyes -->
+  <circle cx="57" cy="69" r="4.6" fill="#3a2318"/>
+  <circle cx="77" cy="69" r="4.6" fill="#3a2318"/>
+  <circle cx="55.6" cy="67.2" r="1.7" fill="#fff"/>
+  <circle cx="75.6" cy="67.2" r="1.7" fill="#fff"/>
+  <path d="M50 61 L61 64" stroke="#3a2318" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M84 61 L73 64" stroke="#3a2318" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M61 78 Q67 82 73 78" fill="none" stroke="#3a2318" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

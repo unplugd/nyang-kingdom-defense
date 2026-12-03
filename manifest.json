@@ -1,0 +1,18 @@
+{
+  "name": "냥법사 왕국 디펜스",
+  "short_name": "냥법사디펜스",
+  "description": "킹덤 러시 스타일의 모바일 캐주얼 픽셀아트 타워 디펜스",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#1e1b18",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

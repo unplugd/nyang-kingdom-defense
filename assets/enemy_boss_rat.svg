@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="bossFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="royalCape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="crownGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Curled thick pink tail -->
+  <path d="M41 122 Q14 123 15 100 Q17 85 28 90 Q33 94 29 104 Q31 112 45 112" fill="none" stroke="#3a2318" stroke-width="7.5" stroke-linecap="round"/>
+  <path d="M41 122 Q14 123 15 100 Q17 85 28 90 Q33 94 29 104 Q31 112 45 112" fill="none" stroke="#fda4af" stroke-width="3.8" stroke-linecap="round"/>
+
+  <!-- Royal crimson velvet cape -->
+  <path d="M42 93 Q24 122 30 140 Q76 147 118 138 Q123 118 106 93 Z" fill="url(#royalCape)" stroke="#3a2318" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M32 136 Q75 144 116 135" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+
+  <!-- Big pompous chubby body & boots/feet -->
+  <path d="M44 92 Q40 131 48 141 Q58 144 62 138 L63 130 L85 130 L86 138 Q91 144 101 141 Q108 131 104 92 Z" fill="url(#bossFur)" stroke="#3a2318" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="74" cy="115" rx="18" ry="15" fill="#f8fafc"/>
+
+  <!-- Fluffy white royal fur collar -->
+  <path d="M44 92 Q54 101 64 96 Q74 102 84 96 Q94 101 104 92 Q92 84 74 87 Q56 84 44 92 Z" fill="#ffffff" stroke="#3a2318" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="74" cy="96" r="5" fill="#facc15" stroke="#3a2318" stroke-width="2.4"/>
+
+  <!-- Cheese-topped Royal Scepter & right paw -->
+  <line x1="112" y1="126" x2="132" y2="54" stroke="#ca8a04" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="112" y1="126" x2="132" y2="54" stroke="#3a2318" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Cheese wedge on scepter -->
+  <polygon points="120,56 146,56 139,37" fill="#fde047" stroke="#3a2318" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="132" cy="50" r="2.2" fill="#eab308"/>
+  <circle cx="139" cy="48" r="1.6" fill="#eab308"/>
+  <!-- Paws -->
+  <path d="M44 98 Q33 106 38 114 Q45 116 50 107" fill="#fda4af" stroke="#3a2318" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M102 98 Q115 100 119 108 Q113 114 105 108" fill="#fda4af" stroke="#3a2318" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Big rat king ears -->
+  <circle cx="48" cy="45" r="18" fill="url(#bossFur)" stroke="#3a2318" stroke-width="3.8"/>
+  <circle cx="48" cy="46" r="11" fill="#fda4af"/>
+  <circle cx="101" cy="45" r="18" fill="url(#bossFur)" stroke="#3a2318" stroke-width="3.8"/>
+  <circle cx="101" cy="46" r="11" fill="#fda4af"/>
+
+  <!-- Head -->
+  <ellipse cx="75" cy="68" rx="31" ry="25" fill="url(#bossFur)" stroke="#3a2318" stroke-width="4"/>
+  <ellipse cx="77" cy="79" rx="13" ry="9" fill="#f8fafc"/>
+
+  <!-- Jeweled Golden Crown -->
+  <path d="M52 44 L49 20 L65 31 L75 14 L85 31 L101 20 L98 44 Z" fill="url(#crownGold)" stroke="#3a2318" stroke-width="3.4" stroke-linejoin="round"/>
+  <circle cx="75" cy="34" r="3.8" fill="#ef4444" stroke="#3a2318" stroke-width="1.6"/>
+  <circle cx="60" cy="36" r="2.8" fill="#3b82f6" stroke="#3a2318" stroke-width="1.4"/>
+  <circle cx="90" cy="36" r="2.8" fill="#3b82f6" stroke="#3a2318" stroke-width="1.4"/>
+
+  <!-- Rosy cheeks -->
+  <ellipse cx="53" cy="74" rx="5.5" ry="3.2" fill="#ff7b93" opacity="0.68"/>
+  <ellipse cx="100" cy="74" rx="5.5" ry="3.2" fill="#ff7b93" opacity="0.68"/>
+
+  <!-- Pompous eyes & brows -->
+  <circle cx="63" cy="65" r="5.2" fill="#3a2318"/>
+  <circle cx="90" cy="65" r="5.2" fill="#3a2318"/>
+  <circle cx="61.5" cy="63" r="1.9" fill="#fff"/>
+  <circle cx="88.5" cy="63" r="1.9" fill="#fff"/>
+  <path d="M55 56 L68 59" stroke="#3a2318" stroke-width="3" stroke-linecap="round"/>
+  <path d="M98 56 L85 59" stroke="#3a2318" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Pink nose, whiskers & proud smirk -->
+  <ellipse cx="77" cy="73" rx="4.5" ry="3.2" fill="#fb7185" stroke="#3a2318" stroke-width="1.8"/>
+  <path d="M68 81 Q77 85 88 79" fill="none" stroke="#3a2318" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="42" y1="72" x2="54" y2="74" stroke="#3a2318" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="42" y1="78" x2="54" y2="78" stroke="#3a2318" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="99" y1="74" x2="111" y2="72" stroke="#3a2318" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="99" y1="78" x2="111" y2="78" stroke="#3a2318" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

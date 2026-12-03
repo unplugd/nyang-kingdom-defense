@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1e1b18"/>
+  <rect x="10" y="10" width="108" height="108" rx="22" fill="#292524" stroke="#f59e0b" stroke-width="4"/>
+  <!-- Castle Battlements -->
+  <rect x="28" y="64" width="72" height="44" rx="6" fill="#475569" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="26" y="54" width="16" height="14" rx="2" fill="#64748b"/>
+  <rect x="56" y="54" width="16" height="14" rx="2" fill="#64748b"/>
+  <rect x="86" y="54" width="16" height="14" rx="2" fill="#64748b"/>
+  <path d="M52 108 V84 A12 12 0 0 1 76 84 V108 Z" fill="#0f172a"/>
+  <!-- Cute Cat Ears & Face -->
+  <polygon points="44,44 40,22 56,34" fill="#fb923c" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="84,44 88,22 72,34" fill="#fb923c" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="64" cy="46" r="19" fill="#fed7aa" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- Golden Crown -->
+  <polygon points="50,30 52,16 59,24 64,14 69,24 76,16 78,30" fill="#facc15" stroke="#b45309" stroke-width="2"/>
+  <!-- Eyes & Nose -->
+  <circle cx="57" cy="46" r="3" fill="#0f172a"/>
+  <circle cx="71" cy="46" r="3" fill="#0f172a"/>
+  <polygon points="62,51 66,51 64,54" fill="#fb7185"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="ghostBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#e0f7fa"/>
+      <stop offset="100%" stop-color="#a5f3fc"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floating ghost silhouette with wavy 3-bump tail & stubby arms -->
+  <path d="M35 66 C23 64 21 53 31 51 C34 32 48 22 64 22 C80 22 94 32 97 51 C107 53 105 64 93 66 C94 82 95 94 90 104 C85 111 78 100 72 104 C66 108 62 108 56 104 C50 100 43 111 38 104 C33 94 34 82 35 66 Z" fill="url(#ghostBody)" stroke="#3a2318" stroke-width="3.8" stroke-linejoin="round"/>
+
+  <!-- Soft specular highlight -->
+  <path d="M44 38 Q51 29 61 29" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Rosy cheeks -->
+  <ellipse cx="45" cy="64" rx="5.2" ry="3.2" fill="#ff8fa3" opacity="0.72"/>
+  <ellipse cx="83" cy="64" rx="5.2" ry="3.2" fill="#ff8fa3" opacity="0.72"/>
+
+  <!-- Big starry eyes -->
+  <circle cx="53" cy="54" r="5.5" fill="#3a2318"/>
+  <circle cx="75" cy="54" r="5.5" fill="#3a2318"/>
+  <circle cx="51.2" cy="52" r="2" fill="#ffffff"/>
+  <circle cx="73.2" cy="52" r="2" fill="#ffffff"/>
+  <circle cx="54.8" cy="56" r="1" fill="#ffffff"/>
+  <circle cx="76.8" cy="56" r="1" fill="#ffffff"/>
+
+  <!-- Playful smile + sticking-out pink tongue -->
+  <path d="M56 64 Q64 70 72 64" fill="none" stroke="#3a2318" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M60 66 Q64 76 68 66 Z" fill="#fb7185" stroke="#3a2318" stroke-width="2" stroke-linejoin="round"/>
+</svg>
